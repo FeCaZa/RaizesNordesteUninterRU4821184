@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Banco SQLite
+*.db
+
+# Ambiente virtual
+venv/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
